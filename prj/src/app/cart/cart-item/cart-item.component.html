@@ -1,0 +1,30 @@
+<div class="cart-item-container">
+    <div class="about-cart-item">
+        <img src={{item.imgSrc}} alt>
+        <h1>
+            <span class="title">{{item.title}}</span>
+            <span class="seller">{{item.sellerName}}</span>
+        </h1>
+    </div>
+
+    <div class="actions-container">
+        <div class="price-cart-item">
+            <div class="conut-container">
+                <app-count [count]="item.count" />
+            </div>
+
+            <div class="price-contaner">
+                <h2>{{item.price | currency: 'USD'}}</h2>
+            </div>
+        </div>
+
+        <div class="actions">
+            <button (click)="removeItem()" class="btn3" mat-stroked-button>
+                Remove
+                <mat-icon>delete</mat-icon>
+            </button>
+        </div>
+
+    </div>
+
+</div>

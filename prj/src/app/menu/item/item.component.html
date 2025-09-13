@@ -1,0 +1,23 @@
+<mat-card class="card" appearance="outlined">
+    <mat-card-header class="headCard">
+        <mat-card-title class="cardTitle">{{item.title}}</mat-card-title>
+        <mat-card-subtitle class="cardSub">{{item.sellerName}}</mat-card-subtitle>
+    </mat-card-header>
+    <img mat-card-image class="image" [src]="item.imgSrc" />
+    <!-- <mat-card-content>
+        
+    </mat-card-content> -->
+    <mat-card-actions class="spaces">
+        <h2>{{item.price | currency : 'USD'}}</h2>
+        <!-- currency -> dollarga aylantirib beradi   -->
+         @if (!showCount || item.count === 0) {
+            <button class="btn" mat-raised-button (click)="onAddToCart()">
+                Buy product
+                <mat-icon>shopping_cart</mat-icon>
+            </button>
+         }@else {
+            <app-count [(count)]="item.count" (countChange)="onCountChange()" />
+         }
+
+    </mat-card-actions>
+</mat-card>

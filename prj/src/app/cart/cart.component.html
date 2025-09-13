@@ -1,0 +1,30 @@
+<div class="cart-container">
+  <mat-card class="cart">
+    <mat-card-header>
+      <mat-card-title>
+        <p class="pname">
+          Cart
+          <mat-icon>shopping_cart</mat-icon>
+        </p>
+      </mat-card-title>
+      <mat-card-subtitle>12 Items</mat-card-subtitle>
+    </mat-card-header>
+    <mat-divider></mat-divider>
+    <mat-card-content class="cart-content">
+      <!-- Content -->
+      @for (item of cartItems; track item.id) {
+        <app-cart-item [item]="item" />
+      }
+    </mat-card-content>
+    <mat-divider></mat-divider>
+    <mat-card-actions>
+      <div class="checkout">
+        <div class="all">
+          <h1>Total: {{total | currency : 'USD'}}</h1>
+          <button class="btnCheck" mat-stroked-button>CheckOut</button>
+        </div>
+      </div>
+    </mat-card-actions>
+  </mat-card>
+
+</div>

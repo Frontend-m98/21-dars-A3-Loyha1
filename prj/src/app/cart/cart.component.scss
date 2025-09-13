@@ -1,0 +1,42 @@
+.cart-container {
+    width: 100%;
+    padding: 20px;
+
+    .cart {
+        padding: 10px;
+
+        mat-card-header {
+            padding: 2px !important;
+
+            .pname {
+                display: flex;
+            }
+        }
+
+        .cart-content {
+            padding: 10px;
+        }
+
+
+        .mat-card-actions {
+            display: flex;
+            justify-content: flex-end;
+
+            .checkout {
+                display: flex;
+                width: 100px !important;
+                justify-content: flex-end;
+
+                .all {
+                    display: flex;
+                    flex-direction: column;
+
+                    .btnCheck {
+                        background-color: rgb(43, 156, 160);
+                    }
+                }
+            }
+        }
+
+    }
+}

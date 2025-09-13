@@ -1,0 +1,47 @@
+.sidenav-container {
+  height: 100%;
+}
+
+.sidenav {
+  width: 200px;
+}
+
+.sidenav .mat-toolbar {
+  background: inherit;
+}
+
+.mat-toolbar.mat-primary {
+  position: sticky;
+  top: 0;
+  z-index: 99;
+}
+
+.mat-toolbar {
+  color: rgb(113, 136, 219);
+  font-weight: bold;
+}
+
+.active-route {
+  background-color: rgb(192, 192, 230);
+  border: 1px solid rgba(192, 113, 174, 0.66)
+}
+
+.mat-nav {
+  background-color: rgb(103, 103, 161);
+}
+
+.nav {
+  color: white;
+}
+
+.wyte {
+  color: white;
+}
+
+.SideBody {
+  background-color: rgb(201, 194, 194);
+}
+
+.first-bar-item {
+  margin-bottom: 5px;
+}
